@@ -1,0 +1,50 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*accessKey*.csv
+*credentials*
+New folder/
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+tfplan
+crash.log
+override.tf
+override.tf.json
+
+# AI models and generated files
+video-ai/models/*.pt
+video-ai/input/
+video-ai/output/
+video-ai/runs/
+
+# Generated media and logs
+*.mp4
+*.avi
+*.mov
+*.log
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# YOLO model weights
+*.pt
+*.onnx
